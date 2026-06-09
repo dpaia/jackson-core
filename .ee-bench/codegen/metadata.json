@@ -7,7 +7,9 @@
   "instance_id": "fasterxml__jackson-core-1309",
   "base_commit": "449ed86748bf672b0a65f13e7f8573298b543384",
   "expected": {
-    "fail_to_pass": [],
+    "fail_to_pass": [
+      "src:com.fasterxml.jackson.core.io.NumberInputTest"
+    ],
     "pass_to_pass": []
   },
   "environment": {
