@@ -7,7 +7,9 @@
   "instance_id": "fasterxml__jackson-core-370",
   "base_commit": "f42556388bb8ad547a55e4ee7cfb52a99f670186",
   "expected": {
-    "fail_to_pass": [],
+    "fail_to_pass": [
+      "src:com.fasterxml.jackson.core.read.TrailingCommasTest"
+    ],
     "pass_to_pass": []
   },
   "environment": {
