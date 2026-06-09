@@ -7,7 +7,10 @@
   "instance_id": "fasterxml__jackson-core-1133",
   "base_commit": "33c2c73e6c8cc9cc2c164a3ceb474f9dcfe513f9",
   "expected": {
-    "fail_to_pass": [],
+    "fail_to_pass": [
+      "src:tools.jackson.core.fuzz.Fuzz32208UTF32ParseTest",
+      "src:tools.jackson.core.json.TestDecorators"
+    ],
     "pass_to_pass": []
   },
   "environment": {
