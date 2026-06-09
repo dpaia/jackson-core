@@ -1,0 +1,17 @@
+{
+  "version": "1.0",
+  "benchmark_type": "codegen",
+  "language": "java",
+  "build_system": "maven",
+  "jvm_version": "8",
+  "instance_id": "fasterxml__jackson-core-973",
+  "base_commit": "eb85a336b1baa50b40f7758a24f0e93d814e70a0",
+  "expected": {
+    "fail_to_pass": [],
+    "pass_to_pass": []
+  },
+  "environment": {
+    "project_root": "/evaluation-project",
+    "is_maven": true
+  }
+}
