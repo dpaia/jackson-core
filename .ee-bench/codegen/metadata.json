@@ -7,7 +7,10 @@
   "instance_id": "fasterxml__jackson-core-1182",
   "base_commit": "d14acac9536939886e432d7145670a9210f54699",
   "expected": {
-    "fail_to_pass": [],
+    "fail_to_pass": [
+      "src:com.fasterxml.jackson.core.read.NumberParsingTest",
+      "src:com.fasterxml.jackson.core.util.TestDelegates"
+    ],
     "pass_to_pass": []
   },
   "environment": {
