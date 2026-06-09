@@ -7,7 +7,9 @@
   "instance_id": "fasterxml__jackson-core-973",
   "base_commit": "eb85a336b1baa50b40f7758a24f0e93d814e70a0",
   "expected": {
-    "fail_to_pass": [],
+    "fail_to_pass": [
+      "src:com.fasterxml.jackson.failing.PerfBigDecimalParser967"
+    ],
     "pass_to_pass": []
   },
   "environment": {
