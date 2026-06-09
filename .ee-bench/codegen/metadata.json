@@ -7,7 +7,9 @@
   "instance_id": "fasterxml__jackson-core-1208",
   "base_commit": "f3b4d7603e217424e48d72fb46a7258d61a49550",
   "expected": {
-    "fail_to_pass": [],
+    "fail_to_pass": [
+      "src:com.fasterxml.jackson.core.constraints.LargeNameReadTest"
+    ],
     "pass_to_pass": []
   },
   "environment": {
