@@ -7,7 +7,10 @@
   "instance_id": "fasterxml__jackson-core-1263",
   "base_commit": "9ed17fc7e9df9203f11ccb17819009ab0a898aa3",
   "expected": {
-    "fail_to_pass": [],
+    "fail_to_pass": [
+      "src:com.fasterxml.jackson.core.io.BufferRecyclerPoolTest",
+      "src:com.fasterxml.jackson.core.util.JsonBufferRecyclersTest"
+    ],
     "pass_to_pass": []
   },
   "environment": {
