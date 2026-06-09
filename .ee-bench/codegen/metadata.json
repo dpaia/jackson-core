@@ -7,7 +7,10 @@
   "instance_id": "fasterxml__jackson-core-1172",
   "base_commit": "fb695545312cc2340604e61642f36138152fba93",
   "expected": {
-    "fail_to_pass": [],
+    "fail_to_pass": [
+      "src:com.fasterxml.jackson.core.jsonptr.JsonPointer1168Test",
+      "src:com.fasterxml.jackson.core.jsonptr.JsonPointerTest"
+    ],
     "pass_to_pass": []
   },
   "environment": {
