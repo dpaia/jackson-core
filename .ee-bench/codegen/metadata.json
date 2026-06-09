@@ -7,7 +7,9 @@
   "instance_id": "fasterxml__jackson-core-964",
   "base_commit": "2b53cce78c6ca037938e6f26d6935c5f9b8c07dd",
   "expected": {
-    "fail_to_pass": [],
+    "fail_to_pass": [
+      "src:com.fasterxml.jackson.core.constraints.DeeplyNestedContentReadTest"
+    ],
     "pass_to_pass": []
   },
   "environment": {
