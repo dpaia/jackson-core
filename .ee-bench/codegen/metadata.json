@@ -7,7 +7,9 @@
   "instance_id": "fasterxml__jackson-core-922",
   "base_commit": "5956b59a77f9599317c7ca7eaa073cb5d5348940",
   "expected": {
-    "fail_to_pass": [],
+    "fail_to_pass": [
+      "src:com.fasterxml.jackson.core.base64.Base64Padding912Test"
+    ],
     "pass_to_pass": []
   },
   "environment": {
