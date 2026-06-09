@@ -7,7 +7,11 @@
   "instance_id": "fasterxml__jackson-core-729",
   "base_commit": "4465e7a383b4ca33f9a011e1444d67d7f58fca1c",
   "expected": {
-    "fail_to_pass": [],
+    "fail_to_pass": [
+      "src:com.fasterxml.jackson.core.BaseTest",
+      "src:com.fasterxml.jackson.core.filter.BasicGeneratorFilteringTest",
+      "src:com.fasterxml.jackson.core.filter.BasicParserFilteringTest"
+    ],
     "pass_to_pass": []
   },
   "environment": {
